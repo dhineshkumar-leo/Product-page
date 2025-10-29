@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <title>Document</title>
+</head>
+<body>
+   <div class="container">
+     <div class="camera">
+        <div class="show">
+            <img class="mainphoto" src="1.jpg" alt="">
+        </div>
+        <div class="item">
+            <button class="but"><img src="1.jpg" alt="" class="cam"></button>
+            <button class="but"><img src="2.jpg" alt="" class="cam"></button>
+            <button class="but"><img src="3.jpg" alt="" class="cam"></button>
+            <button class="but"><img src="4.jpg" alt="" class="cam"></button>
+            <button class="but"><img src="5.jpg" alt="" class="cam"></button>
+            <button class="but"><img src="6.jpg" alt="" class="cam"></button>
+            <button class="but"><img src="7.jpg" alt="" class="cam"></button>
+        </div>
+    </div>
+    <main>
+        <header>Canon EOS 1500D DSLR Camera Body+ 18-55 mm IS II Lens (Black)</header>
+        <div class="st">
+            <ion-icon class="star-color" name="star-outline"></ion-icon>
+            <ion-icon class="star-color" name="star-outline"></ion-icon>
+            <ion-icon class="star-color" name="star-outline"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <del>3 Reviews</del>
+        </div>
+        <div class="cost">
+        <strong>$40.00</strong>
+        <del>$54.00</del>
+        </div>
+        <p>This Canon Camera gives you the freedom to explore different ways to shoot subjects. It packs a multitude of shooting options which you can incorporate in still images to create art that embodies the exact mood and vision you are going for. Don’t worry about the lighting conditions of a place because this camera’s large-sized sensor is designed to capture picture-perfect shots even in a dimly lit environment. Thanks to its Wi-Fi connectivity and NFC paring options, sharing photos is as simple as it gets.</p>
+        <div  class="btn">
+            <div class="col">
+                <label id="cols" for="color">Color</label>
+                <select name="color" id="Select">
+                    <option value="">Black</option>
+                    <option value="">red</option>
+                    <option value="">green</option>
+                </select>
+            </div>
+            <div class="quantity">
+                <label for="Input">Qty</label>
+                <div class="qty">
+                    <button id="minus">-</button>
+                    <p id="count">0</p>
+                    <button id="plus">+</button>
+                </div>
+            </div>            
+        </div>
+        <button id="card">Add to Cart</button>
+
+    </main>
+   </div>
+    <script>
+   let buttons = document.querySelectorAll(".but")
+   let image = document.querySelectorAll(".cam")
+   let mainpic = document.querySelector(".mainphoto")
+   buttons.forEach((btn,index)=>{
+    btn.addEventListener("click",()=>{
+       mainpic.src = image[index].src
+       mainpic.classList.add("animation") 
+       setTimeout(()=>{
+       mainpic.classList.remove("animation") 
+       },300)
+    })  
+    }) 
+    let plus = document.querySelector("#plus")
+    let minus = document.querySelector("#minus")
+    let value = document.querySelector("#count") 
+
+
+    plus.addEventListener("click",()=>{
+        value.innerText = Number(value.innerText)+1
+        
+    })
+    minus.addEventListener("click",()=>{
+        value.innerText =  Number(value.innerText)-1
+
+    })
+    </script>
+
+</body>
+</html>

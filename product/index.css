@@ -1,0 +1,117 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+.star-color{  
+    color: yellow;
+}
+body{
+    width: 90vw;
+    height: 88vh;
+    padding: 40px;
+    background-color: #c3c3c3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.camera{
+    margin-left: 40px;
+}
+.show{
+    padding: 60px;
+    width: 450px;
+    height: 400px;
+    overflow: hidden;
+}
+.show img{ 
+    width: 100%; 
+    height: 100%;
+}
+.show img.animation{
+    transform: translateX(1000px);
+    transition: transform 0.3s ease-out;
+}
+.item button img{
+    width: 80px;
+    height: 80px;
+}
+.item button{
+    width: 90px;
+    height: 90px;
+}
+header{
+    font-size: 30px;
+}
+.st{
+    
+ margin-top: 20px;
+}
+.cost{
+   margin-top: 20px;  
+}
+p{
+  margin-top: 20px;   
+}
+#select{
+      margin-top: 20px;  
+}
+button{
+  margin-top: 20px;     
+}
+.btn{
+    margin-top: 20px;
+    gap: 20px;
+    display: flex;
+ 
+}
+.qty{
+    
+    height: 35px;
+    display: flex;
+    align-items: center;
+    gap:20px;
+    border: 1px solid black;
+
+}
+.qty button{
+  
+    width: 30px;
+    height: 30px;
+    margin-bottom: 19px;
+}
+main{
+    overflow: hidden;
+}
+.quantity{
+    display: grid;
+    gap: 10px;
+}
+.col{
+   display: grid;
+}
+#Select{
+    width: 150px;
+    height: 25px;
+    background-color: rgb(209, 204, 204);
+}
+#card{
+    padding: 10px;
+    width: 100px;
+    background-color: rgb(227, 103, 14);
+    border-radius: 5px;
+}
+del{
+    margin-left: 10px;
+}
+
+.container{
+    padding: 20px;
+    display: flex;
+    background-color: #fff;
+    width: 80%;
+}
+#val{
+    margin-bottom: 15px;
+}
+
